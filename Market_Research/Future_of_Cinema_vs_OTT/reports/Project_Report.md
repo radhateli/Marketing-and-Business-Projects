@@ -28,7 +28,7 @@ The supplied cleaned CSV contains 88 rows and 27 columns. One row is treated as 
 
 The sample is concentrated in the 15–24 age group (63 of 88; 71.6%) and students (59 of 88; 67.0%). Female respondents number 47 (53.4%), male respondents 38 (43.2%), and 3 responses are unspecified. Forty-four respondents (50.0%) report small-town/rural location, 24 (27.3%) Tier 2 and 16 (18.2%) metro. This composition is not representative evidence for all Indian movie consumers.
 
-The supplied CSV has 88 records and no exact duplicate rows in the inspected copy. Likert item missingness ranges from 3 to 4 records; the open-ended decision factor is missing for 23 records. The OTT numeric-hours field has 34 missing values because the existing cleaning code maps `<1 hour` while the observed category label is `Less than 1 hour`. Use the original categorical hours field until the mapping is fixed. The OTT-user field also contains one ambiguous `yes;no` response and three unspecified entries. Missing and ambiguous values should not be silently recoded.
+The supplied CSV has 88 records and no exact duplicate rows in the inspected copy. Likert item missingness ranges from 3 to 4 records; the open-ended decision factor is missing for 23 records. The OTT numeric-hours field has 34 missing values: 28 responses labelled `Less than 1 hour` fail the existing `<1 hour` lookup, and 6 responses are `Not Specified`. Use the original categorical hours field until the mapping is fixed. The OTT-user field also contains one ambiguous `yes;no` response and three unspecified entries. Missing and ambiguous values should not be silently recoded.
 
 ## 5. Main findings
 
